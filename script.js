@@ -1,5 +1,5 @@
 // DEMO: reemplazá este número por el WhatsApp definitivo del negocio antes de publicar.
-const WHATSAPP_NUMBER = "595982544892";
+const WHATSAPP_NUMBER = "595981111111";
 
 function sendWhatsApp(message) {
   const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
