@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Catálogo de ropa deportiva, prendas personalizadas y compras por pedido.">
+  <title>Catálogo de Ropas | Ropa deportiva y personalizados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">ENVÍOS A TODO PARAGUAY <span>•</span> PEDIDOS POR WHATSAPP</div>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Catálogo de Ropas, inicio">
+      <span class="brand-icon">⌂</span><span>CATÁLOGO<br><b>DE ROPAS</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#personalizados">Personalizados</a><a href="#pedidos">Compras por pedido</a>
+    </nav>
+    <a class="button button-green header-cta" href="#contacto">WhatsApp <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> TU ESTILO, TU EQUIPO</p>
+        <h1>VESTÍ TU<br><em>ACTITUD.</em></h1>
+        <p class="hero-text">Ropa deportiva, prendas personalizadas y productos que traemos especialmente para vos.</p>
+        <div class="hero-actions"><a class="button button-blue" href="#productos">Explorar catálogo <span>→</span></a><a class="text-link" href="#personalizados">Diseñá tu prenda</a></div>
+        <div class="hero-note"><span class="check">✓</span> Pedidos fáciles y atención directa</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"></div>
+        <div class="floating-tag"><b>NUEVA</b><span>COLECCIÓN<br>DEPORTIVA</span></div>
+        <div class="hero-number">01 <span>/ 03</span></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">◈</span><p><b>Prendas en stock</b><small>Consultá disponibilidad</small></p></div>
+      <div><span class="benefit-icon">✳</span><p><b>Personalizados</b><small>Diseños a tu gusto</small></p></div>
+      <div><span class="benefit-icon">✈</span><p><b>Compras por pedido</b><small>Amazon y Shein</small></p></div>
+      <div><span class="benefit-icon">➜</span><p><b>Atención directa</b><small>Te respondemos por WhatsApp</small></p></div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="section-heading"><div><p class="eyebrow dark">ENCONTRÁ TU ESTILO</p><h2>PRODUCTOS <em>DESTACADOS</em></h2></div><p class="section-desc">Una selección de prendas para entrenar, competir o vestir todos los días.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="todos">Todos</button>
+        <button class="filter" data-filter="camisetas">Camisetas</button>
+        <button class="filter" data-filter="shorts">Shorts</button>
+        <button class="filter" data-filter="conjuntos">Conjuntos</button>
+        <button class="filter" data-filter="accesorios">Accesorios</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="camisetas">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85" alt="Camiseta deportiva negra"><span class="stock">EN STOCK</span><button class="quick-order" data-product="Camiseta deportiva negra">＋</button></div>
+          <div class="product-info"><div><h3>Camiseta deportiva</h3><p>Liviana · Varios talles</p></div><b class="price">₲ 120.000</b></div>
+          <button class="order-link" data-product="Camiseta deportiva negra">Consultar por WhatsApp <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="camisetas">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=700&q=85" alt="Remera deportiva azul"><span class="stock">EN STOCK</span><button class="quick-order" data-product="Remera deportiva azul">＋</button></div>
+          <div class="product-info"><div><h3>Remera deportiva</h3><p>Tejido cómodo · Unisex</p></div><b class="price">₲ 135.000</b></div>
+          <button class="order-link" data-product="Remera deportiva azul">Consultar por WhatsApp <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="shorts">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=700&q=85" alt="Short deportivo"><span class="stock">EN STOCK</span><button class="quick-order" data-product="Short deportivo">＋</button></div>
+          <div class="product-info"><div><h3>Short deportivo</h3><p>Entrenamiento · Unisex</p></div><b class="price">₲ 100.000</b></div>
+          <button class="order-link" data-product="Short deportivo">Consultar por WhatsApp <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="conjuntos">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=700&q=85" alt="Conjunto deportivo"><span class="tag">DESTACADO</span><button class="quick-order" data-product="Conjunto deportivo">＋</button></div>
+          <div class="product-info"><div><h3>Conjunto deportivo</h3><p>Conjunto de dos piezas</p></div><b class="price">₲ 220.000</b></div>
+          <button class="order-link" data-product="Conjunto deportivo">Consultar por WhatsApp <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="accesorios">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=700&q=85" alt="Gorra deportiva"><span class="stock">EN STOCK</span><button class="quick-order" data-product="Gorra deportiva">＋</button></div>
+          <div class="product-info"><div><h3>Gorra deportiva</h3><p>Estilo urbano</p></div><b class="price">₲ 85.000</b></div>
+          <button class="order-link" data-product="Gorra deportiva">Consultar por WhatsApp <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="conjuntos">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=85" alt="Ropa para entrenamiento"><span class="tag">POR PEDIDO</span><button class="quick-order" data-product="Conjunto de entrenamiento">＋</button></div>
+          <div class="product-info"><div><h3>Conjunto de entrenamiento</h3><p>Consultá colores y talles</p></div><b class="price">₲ 250.000</b></div>
+          <button class="order-link" data-product="Conjunto de entrenamiento">Consultar por WhatsApp <span>↗</span></button>
+        </article>
+      </div>
+      <p class="demo-disclaimer">* Productos, fotografías y precios ilustrativos para esta demostración.</p>
+    </section>
+
+    <section class="custom-section" id="personalizados">
+      <div class="custom-photo"></div>
+      <div class="custom-copy"><p class="eyebrow"><span></span> HECHO A TU MANERA</p><h2>TU IDEA.<br><em>TU DISEÑO.</em></h2><p>¿Tenés un equipo, emprendimiento o una idea especial? Consultá por prendas personalizadas y contanos cómo te gustaría.</p><a class="button button-green" href="#contacto" data-message="Hola, quiero consultar por prendas personalizadas.">Consultar personalizado <span>↗</span></a></div>
+    </section>
+
+    <section class="import-section" id="pedidos">
+      <div><p class="eyebrow dark">TAMBIÉN TRAEMOS PARA VOS</p><h2>¿LO VISTE EN <em>AMAZON O SHEIN?</em></h2><p>Envianos el enlace o una foto del producto que querés comprar. Consultamos disponibilidad y te orientamos con tu pedido.</p><a class="button button-blue" href="#contacto" data-message="Hola, quiero consultar por una compra de Amazon o Shein.">Consultar una compra <span>↗</span></a></div>
+      <div class="import-art"><div class="parcel parcel-one">AMAZON</div><div class="parcel parcel-two">SHEIN</div><span class="plane">✈</span></div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div><p class="eyebrow"><span></span> ¿QUÉ ESTÁS BUSCANDO?</p><h2>HABLEMOS DE<br><em>TU PEDIDO.</em></h2><p>Escribinos y te ayudamos a encontrar lo que necesitás.</p></div>
+      <a class="button button-green big-whatsapp" id="mainWhatsApp" href="#"> <span class="wa-icon">◉</span> ESCRIBINOS POR WHATSAPP <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-icon">⌂</span><span>CATÁLOGO<br><b>DE ROPAS</b></span></a><p>Tu estilo, a tu manera.</p><span>© 2026 · Catálogo de Ropas <small>DEMO ILUSTRATIVA</small></span></footer>
+  <a class="floating-wa" id="floatingWhatsApp" href="#" aria-label="Consultar por WhatsApp">◉</a>
+  <script src="script.js"></script>
+</body>
+</html>
